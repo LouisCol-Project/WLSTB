@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Settings>
+	<General>
+		<ToolIP>192.168.100.4</ToolIP>
+		<ToolSocket>5025</ToolSocket>
+		<BenchName>WLSTB01</BenchName>
+	</General>
+	<Hardware>
+		<GainChannel1>1,5936</GainChannel1>
+		<GainChannel2>1,5962</GainChannel2>
+		<GainChannel3>1,5873</GainChannel3>
+		<GainChannel4>1,5953</GainChannel4>
+		<OffsetChannel1>-0,0439</OffsetChannel1>
+		<OffsetChannel2>-0,0414</OffsetChannel2>
+		<OffsetChannel3>0,0042</OffsetChannel3>
+		<OffsetChannel4>-0,0090</OffsetChannel4>
+		<PressureChannel1>101</PressureChannel1>
+		<PressureChannel2>102</PressureChannel2>
+		<PressureChannel3>104</PressureChannel3>
+		<PressureChannel4>103</PressureChannel4>
+		<ValveOutletChannel1>201</ValveOutletChannel1>
+		<ValveInletChannel1>202</ValveInletChannel1>
+		<ValveOutletChannel2>203</ValveOutletChannel2>
+		<ValveInletChannel2>204</ValveInletChannel2>
+		<ValveOutletChannel3>205</ValveOutletChannel3>
+		<ValveInletChannel3>206</ValveInletChannel3>
+		<ValveOutletChannel4>207</ValveOutletChannel4>
+		<ValveInletChannel4>208</ValveInletChannel4>
+		<Pump>209</Pump>
+		<ThreeWayValve>210</ThreeWayValve>
+		<GreenLight1>301</GreenLight1>
+		<GreenLight2>302</GreenLight2>
+		<GreenLight3>303</GreenLight3>
+		<GreenLight4>304</GreenLight4>
+		<OrangeLight1>305</OrangeLight1>
+		<OrangeLight2>306</OrangeLight2>
+		<OrangeLight3>307</OrangeLight3>
+		<OrangeLight4>308</OrangeLight4>
+		<RedLight1>309</RedLight1>
+		<RedLight2>310</RedLight2>
+		<RedLight3>311</RedLight3>
+		<RedLight4>312</RedLight4>
+	</Hardware>
+	<Path>
+		<WLSTBStackTestReportsPath>T:\Archivage\WLSTB\Rapports_Banc\</WLSTBStackTestReportsPath>
+	</Path>
+</Settings>
